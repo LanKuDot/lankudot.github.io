@@ -1,4 +1,73 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lankudot.airfishlab.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lankudot.airfishlab.com/" rel="alternate" type="text/html" /><updated>2026-11-16T23:02:29+08:00</updated><id>https://lankudot.airfishlab.com/feed.xml</id><title type="html">烏龜漫遊 2.0</title><subtitle>記錄分享在 Unity 上製作遊戲的筆記與心得</subtitle><author><name>烏龜</name></author><entry><title type="html">[遊記] 2025 F1 日本大獎賽</title><link href="https://lankudot.airfishlab.com/blog/2026-11-f1-japan-grand-prix/" rel="alternate" type="text/html" title="[遊記] 2025 F1 日本大獎賽" /><published>2026-11-16T23:00:00+08:00</published><updated>2026-11-16T23:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/f1-japan-grand-prix</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-11-f1-japan-grand-prix/"><![CDATA[<p>看了 F1 也六年多了，現地觀賽就變成人生清單之一。趁著 2025 年 F1 日本大獎賽辦在清明連假期間，也還沒有去過名古屋，又適逢櫻花季，沒有比這個更好的時機了。</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lankudot.airfishlab.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lankudot.airfishlab.com/" rel="alternate" type="text/html" /><updated>2026-12-04T23:09:08+08:00</updated><id>https://lankudot.airfishlab.com/feed.xml</id><title type="html">烏龜漫遊 2.0</title><subtitle>記錄分享在 Unity 上製作遊戲的筆記與心得</subtitle><author><name>烏龜</name></author><entry><title type="html">[電影]《樂園追放》</title><link href="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise/" rel="alternate" type="text/html" title="[電影]《樂園追放》" /><published>2026-12-04T23:00:00+08:00</published><updated>2026-12-04T23:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/expelled-from-paradise</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise/"><![CDATA[<p>在《樂園追放 心之共鳴》上映前兩週，有《樂園追放》的 4K 重映，當然趁這個機會複習這部十幾年前的作品。</p>
+
+<h2 id="樂園與地球">樂園與地球</h2>
+
+<p>在《樂園追放》的世界中，地球在「奈米災害」後被破壞殆盡，人類集體遷往太空生活，如同蜘蛛網般，碩大的太空生活基地「樂園（Deva）」因而誕生。在樂園中生活的人們皆以數位化的形式存在，只有保留出生時的基因資訊，需要時，可以培養出任意年齡的驅體，讓人可以在地球上活動。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/deva.webp" alt="deva" />
+<em>樂園是建立在太空的網路生活空間<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></em></p>
+
+<p>然而近期樂園一直受到來自地球的非法入侵，駭客自稱「Froniter Setter」，向民眾發送另一個太空生活船的招募訊息。樂園最高管理機構「保安局」視此為對樂園安定的威脅，派遣主角保安局三等官「安吉拉．巴爾扎克」前往地球調查。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/angela.webp" alt="angela" />
+<em>看到安吉拉的人設，就可以知道在裡面有很多角度福利<sup id="fnref:1:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></em></p>
+
+<p>地球這時只剩一片荒漠，還在地球生活的人們住在沙屋，帶著中東的生活色彩，不過有些路人還是穿著削肩，就覺得怎麼可能不曬傷。而負責擔任安吉拉嚮導的地球人「丁格」登場的時候，從造型上就給人很強的安心感，幹練的臉型、棕色上梳的中短髮、留著兩側的鬍子配上山羊鬍，再加上牛仔的服裝，還有精準的槍法。恩～標準的帥大叔。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/dingger.webp" alt="dingger" />
+<em>有點邋遢但能力很罩的丁格，安心信賴！<sup id="fnref:1:2"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></em></p>
+
+<h2 id="機械設計">機械設計</h2>
+
+<p>除了世界觀與人物設計外，《樂園追放》的機械設計也很吸引人，廣義來說這部也可以算是機人番吧。樂園配給出動的保安官的機器人名為「阿羅漢」，在待機狀態下是一顆圓球，初次登場時從球型變成機器人的過程實在是帥到不行。駕駛座會從機身背面彈出，駕駛員由此進出。駕駛座像重機座椅，所以駕駛員會以略向前趴著的姿勢駕駛，雖然我覺得這樣的設計是在發送福利就是，哈哈。但缺點是需要樂園的網路支援才能操作，否則只是塊廢鐵。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/arhan-rest.webp" alt="arhan-rest" />
+<img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/arhan-activated.webp" alt="arhan-activated" />
+<em>從收納的球型到啟動時的型態，都超級帥氣</em></p>
+
+<p>而後期登場的「新阿羅漢」則是蛋型，除了機型更加帥氣外，規格也不同於阿羅漢。不像阿羅漢需要投射艙才能登陸地球，新機型能夠直接進入大氣層。另外武器也採用模組形式，舊型則是內置機槍、光束炮、劍盾，採用模組的好處是火力不受機體大小限制。我最喜歡的莫過於在逃離樂園時所使用的電磁砲了，從裝備到發射超級有氣勢。而且瞄準時還有計算磁場影響，因此發射軌道是曲線的，設定相當細微。當然模組化的缺點就是新機型沒有內置的武器，所以模組提前被破壞的話，新阿羅漢就相當脆弱。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/model-kit.webp" alt="model-kit" />
+<em>我買了組裝模型，但不知道什麼時候才會組到</em></p>
+
+<h2 id="壞人">「壞人」</h2>
+
+<p>回到事件中的駭客也是很有意思。在安吉拉與丁格的追查下，才發現這個「駭客」是一個有自主意識的 AI。它是當時人類為了競爭遷移到太空生活的計劃之一ー「Frontier Setter」ー所研發，作為太空移民船「創世方舟號（Genesis Ark）」的自主管理 AI，在持續進化後擁有「自我」。不同於科幻作品常見的邪惡 AI，Frontier Setter 一直忠心於完成人類給予的任務，在太空中的創世方舟號建造完成後，最後一步就是招募人類登船，所以才會向樂園發送招募訊息。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/frontier-setter.webp" alt="frontier-setter" />
+<em>Frontier Setter 當初登場的時候，因為跟想像中的不一樣，反而感覺更加可愛<sup id="fnref:1:3"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></em></p>
+
+<p>通情達理的安吉拉回到樂園後，向保安局解釋原委，請求不要消滅 Frontier Setter。然而保安局卻視安吉拉有叛變之嫌，剝奪保安官的身份之外，還被壓縮人格資料，這樣的懲罰也滿符合數位化人格的世界觀。這邊的反轉，才讓人覺得原來樂園是不好的一方，管理層怕的是人心動搖。但劇情也沒有很強烈地突顯出樂園是個反烏托邦，因為生活在裡面的人都很快樂，也沒有理會 Frontier Setter 的勸誘訊息。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/three-gods.webp" alt="three-gods" />
+<em>保安局高官的形象分別是象頭神、宙斯、仁王那羅延天<sup id="fnref:1:4"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></em></p>
+
+<p>安吉拉被關後，Frontier Setter 的所在位置也被曝露出來，保安局指示所有在地球的保安官前往阻止它發射火箭，以完成創世方舟號。Frontier Setter 在安吉拉的這次的行動中學到「仁義」的概念，也就是「回報受到他人幫助」的行為。所以為了報答安吉拉，將她從樂園中救出來，以貫徹「仁義」的行為。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/jingi.gif" alt="jingi" />
+<em>「仁義」的手勢也很有趣</em></p>
+
+<h2 id="最後決戰">最後決戰</h2>
+
+<p>最終決戰當然迎來高潮。要對抗來勢洶洶的樂園追兵，安吉拉就只有新阿羅漢一機，當然不可能一機制霸全場，再加上保安官都是訓練有素的人員，所以相同戰法是無法一直有效的。也因此在最後保衛戰中，新阿羅漢的模組化武器系統就發揮了戰術變換的優勢，戰鬥過程既華麗又過癮。尤其是正常鏡頭中快，特寫鏡頭下慢，兩者之間的流暢切換帶來很好的戰鬥節奏。</p>
+
+<p>最後撐到火箭發射前，Frontier Setter 向安吉拉發出登船邀請，但安吉拉想在地球探索可能性而惋拒了它。Frontier Setter 從頭到尾都對人類沒有敵意，甚至到了最後一刻都還是想要完成人類給予它的任務。在它說著再見，作為它的身體的機器人停止運作，隨之是背後的火箭冉冉升空，這一幕真的會讓人流眼淚。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-04-expelled-from-paradise/final-scene.webp" alt="final-scene" /></p>
+
+<h2 id="後話">後話</h2>
+
+<p>《樂園追放》是難得在虛淵玄的筆下沒有發人便當的作品之一。在前一年的《翠星上的加爾岡緹亞》動畫也是這樣的劇情形式：一開始認為自己才是正確的一方，後來才發現原本相信的才是錯的，最後轉而幫助另一方。</p>
+
+<p>另外我也很喜歡安吉拉的角色成長過程。一開始奮力找出入侵來源，到地球後討厭這個環境，但還是聽著丁格的建議，不與樂園連線，想憑著自己的力量來解決事情。在丁格身上學到很多地球的事後，也對地球改觀。到後來為了 Frontier Setter 向樂園求情，反而自己受到懲罰的行為，很難不喜歡安吉拉的個性啊。最後也回收了標題成為「被樂園驅逐的人」。</p>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>擷圖來自<a href="https://www.facebook.com/EFP.official">官方粉專</a>與<a href="https://rakuen-tsuiho.com/">官方網頁</a> <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a> <a href="#fnref:1:1" class="reversefootnote" role="doc-backlink">&#8617;<sup>2</sup></a> <a href="#fnref:1:2" class="reversefootnote" role="doc-backlink">&#8617;<sup>3</sup></a> <a href="#fnref:1:3" class="reversefootnote" role="doc-backlink">&#8617;<sup>4</sup></a> <a href="#fnref:1:4" class="reversefootnote" role="doc-backlink">&#8617;<sup>5</sup></a></p>
+    </li>
+  </ol>
+</div>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[在《樂園追放 心之共鳴》上映前兩週，有《樂園追放》的 4K 重映，當然趁這個機會複習這部十幾年前的作品。]]></summary></entry><entry><title type="html">[遊記] 2025 F1 日本大獎賽</title><link href="https://lankudot.airfishlab.com/blog/2026-11-f1-japan-grand-prix/" rel="alternate" type="text/html" title="[遊記] 2025 F1 日本大獎賽" /><published>2026-11-16T23:00:00+08:00</published><updated>2026-11-16T23:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/f1-japan-grand-prix</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-11-f1-japan-grand-prix/"><![CDATA[<p>看了 F1 也六年多了，現地觀賽就變成人生清單之一。趁著 2025 年 F1 日本大獎賽辦在清明連假期間，也還沒有去過名古屋，又適逢櫻花季，沒有比這個更好的時機了。</p>
 
 <p>這篇記錄這次現地的所現所聞，至於行程安排的部份則是在<a href="/blog/2025-05-f1-japan-grand-prix-trip-planning/">另一篇文章</a>。</p>
 
@@ -749,52 +818,4 @@
 
 <p>這部由 Netfilx 出資的動畫電影，完全可以體會到財力雄厚。不僅作畫細緻，角色表情動作靈活，連打鬥場面也不馬虎。我很喜歡角色的設計，無論是彩葉和輝耀姬的現實服裝還是在月讀中的虛擬分身造型，還是八千代的造型都相當吸引人。月讀的世界設計則是日式奇幻主題，劇情第一次進入月讀世界時，以鳥居作為登入口，進入有著宏大的建物、豐富的市集、形形色色的虛擬分身的遼闊空間，帶出這裡是一個能夠自由自在生活的另一個世界。音樂部份請來 V 家著名的作曲家，像是 ryo、HoneyWorks、40mP 等。劇中由聲優親自演唱的多首原創曲之外，也有 cover 曲，尤其是以《World Is Mine》為頭的組曲，開頭一出來就令人起雞皮疙瘩了。當中也不乏彩蛋，像是月讀主打遊戲是三對三的 LOL，還有大戰中用 Beat Saber 的方式擊敗來襲的敵人。另外我第一次聽到這麼活潑的早見沙織，最近對她的印象就是間諜家家酒的約兒，沒想到在這裡情緒非常高昂，而且歌聲很好聽。</p>
 
-<p>劇情的部份就比較四平八穩，但感人的部份還是會想流淚，尤其是輝耀姬對著彩葉說我愛妳那一幕。可惜的是結尾部份有點硬，不過跳出下一部 Netflix 影片的假結束我還滿喜歡的，當下還以為真的結束了。但重要的是有滿滿的勝者早餐！以作畫、演出、音樂的品質，自己還滿希望可以在電影院中再體驗一次。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[如果竹取物語發生在科技進步的世界中，那會怎麼發展？不僅角色設計豐富、作畫細緻、動作場面靈活，而且還有百合要素！如果還有經歷過 V 家繁盛時期，那一定要看看《超時空輝耀姬！》。]]></summary></entry><entry><title type="html">[電影] 2024 看過的那些動畫電影們</title><link href="https://lankudot.airfishlab.com/blog/2026-04-watched-animation-movies-in-2024/" rel="alternate" type="text/html" title="[電影] 2024 看過的那些動畫電影們" /><published>2026-04-15T00:00:00+08:00</published><updated>2026-04-15T00:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/watched-animation-movies-in-2024</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-04-watched-animation-movies-in-2024/"><![CDATA[<p>2024 年看的動畫電影一共 4 部，最喜歡的莫過於以蒸氣龐克為主題的《蒸氣男孩》了，也很喜歡充滿百合香氣的《莉茲與青鳥》。另外還有兩人從小一起創作漫畫到長大被迫別離的《驀然回首》，以及在聖誕節幸福氛圍中帶點危機的《SPY×FAMILY CODE: White》。</p>
-
-<h2 id="蒸氣男孩">蒸氣男孩</h2>
-
-<p><img src="/assets/images/blog/2026/2026-04-15-watched-animation-movies-in-2024/poster-steamboy-thumb.jpg" alt="poster-steamboy-thumb" /></p>
-
-<p>如果有種液體在氣化時能提供大量蒸氣，那把它壓縮儲存在小鐵球中的話，就可以提供比擬數個巨大鍋爐的能量，電影如此把核能的概念投射到蒸氣世界中。面對這麼夢幻的能源，主角雷的爸爸愛德華與爺爺洛伊德想法開始分歧。一方是醉心實現夢想而被財團利用，一方則是發覺技術被惡魔化而想辦法阻止。雷原本也是位無邪的天才發明家，相信科學就是用來造福人們的，但在捲入事件後，想法也開始改變。英國、蒸氣、工業革命、科學與惡魔，《蒸氣男孩》就是一部典型的蒸氣龐克電影。</p>
-
-<p>這部電影製作時 3D CG 技術剛起步，但是在電影中卻沒有違合感。拜 3D CG 的幫助，電影中有許多長鏡頭與視角推移，讓大場面更加震憾。最喜歡的一幕就是出動多臺火車頭要拉住巨城的場景。鏡頭從火車頭開始，火車頭拉動後鏡頭沿著鐵鍊開始移動，帶到在水中的鬆垮的鐵鍊被一節一節拉起。鏡頭再順著飛濺水花，一路帶到巨城的遠景，一氣呵成。不愧是日本動畫史中製作時間最長、經費最高的電影之一。如果喜歡蒸氣龐克的話，一定不能錯過。</p>
-
-<p>另外音樂的部份也是一大亮點，沒想到動畫電影也用上真人電影的配樂規格。配樂是由 Steve Jablonsky 製作，《變形金剛》的配樂也是他製作的。最喜歡的兩個配樂，一個是雷在逃離蒸氣機械車的追逐時的，急促的小提琴弦律，再加上低音號低沉的聲音，充滿壓力與緊張感。另一段則是蒸氣城準備起飛時，所有儀表板歸零的瞬間，配樂也下了空白，在那個當下讓人倒吸一口氣。大場面配上管弦樂，讓氣氛達到最高點，非常推薦使用耳機來看這部電影。後來也收藏了電影原聲帶，就為了能一再回味電影配樂。</p>
-
-<h2 id="莉茲與青鳥">莉茲與青鳥</h2>
-
-<p><img src="/assets/images/blog/2026/2026-04-15-watched-animation-movies-in-2024/poster-liz-and-the-blue-bird-thumb.jpg" alt="poster-liz-and-the-blue-bird-thumb" /></p>
-
-<p>這就是「勝者的早餐，百合的滋味」嗎？一部電影可以一而再、再而三地販售百合劇情嗎，真的是太…香了。</p>
-
-<p>《莉茲與青鳥》是《吹響吧！上低音號》的外傳故事，圍繞在北宇治高中管樂團中，吹奏長笛的希美與吹奏雙簧管的霙之間的友情關係。《莉茲與青鳥》同時也是電影中的繪本故事，喜歡莉茲的青鳥化做人形，想陪伴獨自生活的莉茲一起生活，而莉茲也喜歡著青鳥，並希望能永遠在一起。</p>
-
-<p>莉茲與青鳥的關係映也照著希美與霙的關係。高一時，外向的希美向內向的霙搭話，詢問要不要一起參加管樂社，如同故事中的青鳥找上莉茲。霙為了維持這份關係，在社團中努力練習，平常也只跟希美相處。到了高三要決定大學升學方向時，看到霙拿著音樂大學招生簡章的希美，說著就去讀音樂大學吧，聽到這句話的霙也決定要讀同一所大學。</p>
-
-<p>同個時期，管樂社要參加大賽的自選曲亦是以《莉茲與青鳥》的故事譜成的，希美與霙分別擔崗第三樂章中的長笛與雙簧管的獨奏。在這個樂章中兩個樂器會交互演奏，就像是莉茲與青鳥在對話。然而她們在團練中卻沒有很順利，好像兩人之間有著隔閡，反而沒有發揮實力。原來前陣子希美發現霙會開始主動邀約其它人，再加上希美曾經退出社團過，實力其實不夠跟霙上同一所音樂大學，深怕失去霙的希美因而開始刻意避開她。</p>
-
-<p>練習不順利的兩人，各自找人談心後，發現這個不希望一方離開的心情，就像繪本故事中莉茲想把青鳥永遠留住一樣，兩人才意識到原來希美才是莉茲，而霙才是青鳥。在繪本故事的最後，莉茲覺得自己反而限制住應該生活在廣闊天空的青鳥，含著淚向青鳥說妳不應該待在我身邊，而一心希望莉茲能幸福快樂的青鳥又不忍心拒絕她，也哭著向莉茲道別，並向她說自己也很幸福。正視自己心情的霙，在練習中完美詮釋這個樂章，見到霙的完整實力的希美，也意識到自己不能再束縛住霙了，而是一起努力完成不同的目標，兩人最後解開心結。</p>
-
-<p>之前就知道《吹響吧！上低音號》這個作品，但是一直沒有機會看到動畫還有劇場版。這次應朋友的邀請，一起去看了《莉茲與青鳥》的特別場，也再次體驗到京阿尼的細緻的作畫表現。很喜歡開頭希美與霙一起從校門口走到團練教室的過程，整個片段只有少少的對話，主要透過肢體語言與表情來傳達兩人個性的不同。繪本故事與劇情也交互演出，每個繪本故事的段落為劇情下了註解，或是為了下段劇情起了頭。雖然劇情主要是演奏第三樂章，但是在繪本故事中的背景交響樂存在感也很重，就好像在聽其它樂章的演奏。第三樂章的完整演奏也非常棒，就算我是交響樂的外行人，也可以感受到這一段跟前面練習完全不一樣，雙簧管的樂音更豐富，在合奏中更加突出了，也把情感推向最高潮。隨後希美與霙在理化教室敞開心胸對談的場景，直接讓整個電影院充滿粉紅空氣。結束後腦內充滿粉紅泡泡，真的是太香太甜了。</p>
-
-<h2 id="驀然回首">驀然回首</h2>
-
-<p><img src="/assets/images/blog/2026/2026-04-15-watched-animation-movies-in-2024/poster-lookback-thumb.jpg" alt="poster-lookback-thumb" /></p>
-
-<p>創作受同學喜歡的四格漫畫的藤野，發現新刊的風景四格更受同學歡迎，才知道是由長期不來上學的京本所畫的。不甘風采被搶走的藤野，開始磨練畫技，然而即使努力了多年，還是比不上京本的畫技。原本打算放棄畫畫的她，在被委託拿畢業證書到京本家的機會下，才發現京本非常崇拜自己，自此兩個人成為摯友，並開始一起創作漫畫。然而就在被詢問要不要一起出連載時，覺得自己追不上藤野腳步的京本卻拒絕了，且決定去就讀美術大學。但這個決定，卻讓京本後來遇到隨機殺人犯，從此天人永隔。</p>
-
-<p>京本在學校遇到的犯人就是影射真實的京阿尼事件，犯人覺得自己的作品被抄襲，憤而到學校行兇。事件過了一陣子之後，藤野再次回到京本的房間前。此時劇情出現不同的世界線，成為跆拳道手的藤野，要去練習的路上見到犯人往學校的方向去，見義勇為的她在京本被襲擊之際把犯人打倒。這段劇情彷彿在說藤野覺得當初繼續練習跆拳道，沒有因為漫畫遇上京本的話，京本現在就會活著了。世界線收束，一張四格漫畫的草稿從門縫飄出來，正好漫畫的標題就是《驀然回首》，以為京本還活著的藤野進到房間內。然而房內昏暗，而且空無一人，只是因為窗戶還開著。藤本回頭看到小學時為京本簽名的那件半纏掛在門後，這才發現京本是真的很崇拜她。這一整段劇情也是我最喜歡的部份，在悲傷之際，原本以為 if 線是給前面發生的事原來是夢的期望，但回到現實，才發覺這一切都是真實的，同時標題回收，再把悲傷情緒上推上去，很難忍住淚水。雖然電影時長不長，但是劇情卻很紮實。</p>
-
-<h2 id="spyfamily-code-white">SPY×FAMILY CODE: White</h2>
-
-<p><img src="/assets/images/blog/2026/2026-04-15-watched-animation-movies-in-2024/poster-spy-family-code-white-thumb.jpg" alt="poster-spy-family-code-white-thumb" /></p>
-
-<p>為了在學園的甜點實習上獲得校長的青睞，以讓阿尼亞獲得星星，黃昏決定帶上全家一起到北方的弗利吉斯旅行，並尋找校長愛吃的甜點「梅勒梅勒」，想要重現那個味道。在前往當地的火車上，阿尼亞偶然吃下軍人原本要運送的唯一一顆「可以顛覆東西兩國平衡」的夢幻巧克力。好在約兒即時發現，痛打被當作巧克力怪盜的軍人，阿尼亞才免得被抓走。</p>
-
-<p>抵達弗利吉斯後，阿尼亞一行人拜訪發明「梅勒梅勒」的餐廳，並幸運地點到最後一份「梅勒梅勒」。然而隨後進來的將軍斯奈德爾也指定要吃這個甜點，於是黃昏提議與斯奈德爾進行一場試吃比賽。但沒想到這名將軍亦是位美食家，最後黃昏輸了比賽，也只能把甜點讓出去。由於店家要等到平日才能進貨，黃昏向店家詢問所需食材後，一家人到鎮上市集找尋，也一同享受冬日慶典的氣氛。</p>
-
-<p>然而所需的食材之一ー利口酒ー卻遍尋不著，為了不讓黃昏與約兒失望，阿尼亞與彭德晚上從飯店偷遛出去，打算憑一己之力找到利口酒。落單的阿尼亞，正好被當時在火車上想抓住她的軍人撞見，彭德雖然做了抵抗，但還是阻止不了阿尼亞被帶走。黃昏與約兒找到落單的彭德後，看到牠嘴裡留下的衣物碎片，知道綁架阿尼亞的人就是軍方。黃昏與約兒為了營救阿尼亞，朝向軍方出擊。</p>
-
-<p>這部在日本聖誕節上映的電影，不走主線劇情的諜報或暗殺風格，而是著重在佛傑家如何學習成為一家人的溫馨路線，雖然沒有親人關係，但每個人與狗都想為這個家出一份力。當然間諜家家酒免不了打倒邪惡的敵人的橋段，很喜歡在最後決戰中因個人長處而有不同的手段的安排。黃昏利用計劃與喬裝接近敵方將軍，最後還變成兩個將軍在互打，搞得軍人們相當混亂。約兒則是面對難纏的改造人，她也只能使出全力應戰，展現強大的身體素質。至於阿尼亞依舊是顏藝擔當。原來當時吃下去的巧克力中藏有機密情報，而軍方非常想要這份資料，所以在飛船上一直被催促著去上廁所。阿尼亞為了忍住便意，而看到大便神的幻覺的那一段演出。用童話般的手繪場景，類比大便快從屁股出來的過程，有類似經驗的話真的可以感同身受。這段是我覺得整部電影最精彩的地方，還以為是湯淺政明負責這一段的呢。</p>
-
-<p>可惜美中不足的是，在廣場上做為記念碑展示的飛機居然還可以飛行，而且無線電也還可以使用，又剛好有飛機用油可以補給，感覺就是為了能讓黃昏「合理」上飛船而設計的。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[2024 年看的動畫電影一共 4 部，最喜歡的莫過於以蒸氣龐克為主題的《蒸氣男孩》了，也很喜歡充滿百合香氣的《莉茲與青鳥》。另外還有兩人從小一起創作漫畫到長大被迫別離的《驀然回首》，以及在聖誕節幸福氛圍中帶點危機的《SPY×FAMILY CODE: White》。]]></summary></entry></feed>
+<p>劇情的部份就比較四平八穩，但感人的部份還是會想流淚，尤其是輝耀姬對著彩葉說我愛妳那一幕。可惜的是結尾部份有點硬，不過跳出下一部 Netflix 影片的假結束我還滿喜歡的，當下還以為真的結束了。但重要的是有滿滿的勝者早餐！以作畫、演出、音樂的品質，自己還滿希望可以在電影院中再體驗一次。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[如果竹取物語發生在科技進步的世界中，那會怎麼發展？不僅角色設計豐富、作畫細緻、動作場面靈活，而且還有百合要素！如果還有經歷過 V 家繁盛時期，那一定要看看《超時空輝耀姬！》。]]></summary></entry></feed>
