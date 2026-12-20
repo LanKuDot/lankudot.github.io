@@ -1,4 +1,94 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lankudot.airfishlab.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lankudot.airfishlab.com/" rel="alternate" type="text/html" /><updated>2026-12-04T23:09:08+08:00</updated><id>https://lankudot.airfishlab.com/feed.xml</id><title type="html">烏龜漫遊 2.0</title><subtitle>記錄分享在 Unity 上製作遊戲的筆記與心得</subtitle><author><name>烏龜</name></author><entry><title type="html">[電影]《樂園追放》</title><link href="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise/" rel="alternate" type="text/html" title="[電影]《樂園追放》" /><published>2026-12-04T23:00:00+08:00</published><updated>2026-12-04T23:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/expelled-from-paradise</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise/"><![CDATA[<p>在《樂園追放 心之共鳴》上映前兩週，有《樂園追放》的 4K 重映，當然趁這個機會複習這部十幾年前的作品。</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lankudot.airfishlab.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lankudot.airfishlab.com/" rel="alternate" type="text/html" /><updated>2026-12-20T12:32:23+08:00</updated><id>https://lankudot.airfishlab.com/feed.xml</id><title type="html">烏龜漫遊 2.0</title><subtitle>記錄分享在 Unity 上製作遊戲的筆記與心得</subtitle><author><name>烏龜</name></author><entry><title type="html">[電影]《樂園追放 心之共鳴》</title><link href="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise-2/" rel="alternate" type="text/html" title="[電影]《樂園追放 心之共鳴》" /><published>2026-12-20T12:30:00+08:00</published><updated>2026-12-20T12:30:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/expelled-from-paradise-2</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise-2/"><![CDATA[<p>《樂園追放 心之所向》延續了上一部的發展，也補足了一些世界觀。但劇情上沒有解決任何事情，還讓安吉拉扮黑臉，我實在是不能接受。</p>
+
+<h2 id="安吉拉事件之後">安吉拉事件之後</h2>
+
+<p>在安吉拉被逐出「樂園」之後，保安局的管理層為了加強樂園的管理，利用安吉拉留在樂園的人格資訊，製成不同的技能模組。就像《駭客任務》那樣，讓保安局的訓練生可以快速學習技能，即早投入管理樂園的治安。同時樂園也開始減少記憶體的配給，像是剃除外圍區域，或是減少居民的運算能力。</p>
+
+<p>電影就以追逐記憶體小偷作為開場。雖然追逐戰很熱血，但是對於「記憶體」是用貨箱裝載，得要用載具運輸，然後「打開」就能使用這件事，我一直覺得不太契合「虛擬空間」的設定。如果像是前作的安吉拉那樣，開啟終端機操作面板，然後在線路空間下與小偷搏鬥還比較有趣，然後小偷也是藉由連線管道挪走記憶體。但或許是為了讓居民有「生活感」，維持心理建康，所以才這樣設計的吧。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/memory-package.webp" alt="memory-package" />
+<em>以現在的記憶體價格來說，這樣載也是很容易成為目標的</em></p>
+
+<h2 id="史密斯探員">史密斯探員</h2>
+
+<p>知道這件事的安吉拉，為了報復樂園隨意利用她的人格資料，向樂園散佈「安吉拉病毒」。病毒會對殘留在技能模組中的安吉拉因子產生反應，進而產生安吉拉的意識，並與原本的意識融合。就探員所說：「我既是我，也是安吉拉。」</p>
+
+<p>產生安吉拉的意識的探員，集體離開樂園到地球生活，並在離開時刪除自己在樂園的人格資料，以防被利用，樂園把這些人稱為「墮落者（The fallen）」。我覺得這個名字取得滿棒的，除了對樂園來說，這些人選擇離開這個美好的地方是自甘墮落之外，另外從視角來看，這些人是從樂園「下落」到地球。</p>
+
+<p>樂園想阻止這件事，但安吉拉模組的效益實在是太香了，所以就在部份保安官中植入 AI。這些人平常與一般保安官沒有差別，但只要發覺有人對樂園是潛在威脅，AI 就會接管被植入者的人格，成為無情殺人機器。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/controlled-by-ai.webp" alt="controlled-by-ai" />
+<em>曾經是朋友的人，被 AI 控制後面無表情</em></p>
+
+<h2 id="機械設計">機械設計</h2>
+
+<p>機械設計仍然是一大看點，其中最帥的就是敵人的 boss 機了。對比阿羅罕的球體，boss 機從一個方塊體開始展開，伸出大腳，撐起身體，展開手與頭部，最後點亮紅色的眼睛。再配上前面的小兵戰，這一整段很有遊戲打 boss 的感覺。<a href="https://youtu.be/RxFirnw45yU&amp;t=41">官方 Youtube</a> 上也可以看到這一整段過程。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/boss-transform-1.webp" alt="boss-transfrom-1" />
+<em>光腳部伸出來就很有氣勢</em></p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/boss-transform-2.webp" alt="boss-transform-2" />
+<em>背光最能展現威壓感了</em></p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/boss-transform-3.webp" alt="boss-transform-3" />
+<em>什麼時候會出組裝模型！</em></p>
+
+<p>而除了阿羅罕之外，這次在地球上也有更多載具可用，最酷的就是機動裝甲了。在地面移動時，可以變成摩托車騎乘，不用時也可以作為外骨骼提供地形攀爮優勢，還能變成噴射裝甲執行空中行動。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/motorbike-suit.webp" alt="motorbike-suit" />
+<em>從裝甲外型就能知道它可以是個載具</em></p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/flying-suit.webp" alt="flying-suit" />
+<em>但沒想到還可以有噴射引擎可以飛行</em></p>
+
+<h2 id="地球">地球</h2>
+
+<p>而這次的故事一樣不只有在樂園中發生，主角們到地球的主要目地就是找出這些墮落者的去向。在搜索的過程中存在著威脅ー會吞食機械物質如史萊姆般的物質，這個物質甚至還會攻擊人。原來這個物質就是當時造成地球毀壞的「奈米機器」。當時的人類製作出這個機器，可以接收使用者的意志，進而變成使用者想要的樣子。然而後來奈米機器失控，開始吞噬週圍的物質，造成各地的災情。這些奈米機器到現在仍然留有當時使用者的意識而持續活動著。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/big-hole.webp" alt="big-hole" />
+<em>奈米機器「吃」出了許多大洞</em></p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/at-the-edge-of-big-hole.webp" alt="at-the-edge-of-big-hole" />
+<img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/bismuth-crystal.webp" alt="bismuth-crystal" />
+<em>大洞表面的結晶體形式在現實生活中是「鉍」金屬的晶體</em></p>
+
+<p>至於目標墮落著們呢？原來他們在覺醒來到地球之後，除了與安吉拉的意識融合之外，彼此之間也可以共享意識，成為一個安吉拉的意識集合體，並在地球上建立生活基地。雖然有點抽象，就好像是每個人之間可以辨別彼此，但又可以知道對方在想什麼，而且對方的想法也是自己的想法。</p>
+
+<h2 id="意外的登場">意外的登場</h2>
+
+<p>看到這邊，一定會想說那安吉拉是不是也會登場呢？沒錯，不過我在看電影之前就被官方的週邊情報給劇透了。所以安吉拉登場時，並沒有很意外，哈哈。</p>
+
+<p>但！</p>
+
+<p>我沒想到丁格也有登場！</p>
+
+<p>當下老丁格登場時，影廳內的驚呼聲此起彼落。現在老丁格在雪山中的小木屋與家用機器人（聲優也是當時 Frontier Setter 的聲優）過著退休生活。從火爐上的照片中可以知道，在上一部之後丁格與安吉拉一起生活，而且還生了三個孩子！真羨慕。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/old-dinger.webp" alt="old-dinger" />
+<em>官網上老丁格的介紹是「住在地球雪山裡的老人」，什麼老人，一梯退三步，這是要叫學長的</em></p>
+
+<p>所以我說這部應該在上一部的三十年後，就是從丁格的外表去推算的。不過安吉拉卻還是保持三十年前的樣子，不愧是樂園的技術。</p>
+
+<h2 id="劇情意義不明">劇情意義不明</h2>
+
+<p>然而我最不能接受的就是把安吉拉寫成壞人。</p>
+
+<p>在最後決戰中要面對的就是與奈米機器融為一體的夥伴拉貴爾，安吉拉提議在傷害擴大之前，搶先一步攻擊拉貴爾。然而在作戰執行中，加百列轉而不從之外，還謿諷安吉拉是不是因為之前被奈米機器拒絕過，才視它為威脅。此外加百列還跳機，讓安吉拉氣到不行。在計劃被打亂的情況下，當然安吉拉被奈米機器打到無以還手。而跳機的加百列來到拉貴爾身邊，最後用情感喊話的方式讓拉貴爾解除奈米機器的攻擊。</p>
+
+<p>其實就設定來說，用情感喊話做為解法還算合理。因為拉貴爾一直視加百列為朋友，也渴望友情。然而拉貴爾卻是被植入 AI 的保安官，她對自己會無意識地做出傷害朋友的行為感到害怕。在攻擊另外一名保安官後，心靈空洞的她接觸奈米機器，才造成最後的樣子。所以由加百列來安慰拉貴爾是合情合理。</p>
+
+<p><img src="/assets/images/blog/2026/2026-12-20-expelled-from-paradise-2/angela.webp" alt="angela" />
+<em>在劇中最後「黑化」的安吉拉</em></p>
+
+<p>但問題就在於劇情讓安吉拉和加百列吵了一架，還讓安吉拉變成不講理的一方。我覺得安吉拉的判斷是正確的，奈米機器本來就是個威脅。還不如寫成讓加百列照作戰計劃執行，但不管怎麼做都沒辦法接觸到拉貴爾。直到加百列想到她們經歷過的種種種，最後用喊話的方式解除拉貴爾封閉的心靈。然後安吉拉說著：「沒想到還可以這樣做啊。」也可以好好呼應標題的「心之共鳴」。而且最後一幕是安吉拉去找老丁格，老丁格說：「妳最後還是招幕失敗了啊。」這句台詞讓吵架顯得很荒謬。</p>
+
+<p>另外我以為劇情主線會是發現樂園其實不是那麼好的地方後，選擇向樂園反抗，或是找出抵抗 AI 的方法。結果結局是加百列與拉貴爾消失在暴風雪之中，另一幕也看到樂園造出新的拉貴爾與主角最初的朋友佩萊繆。所以是要離群索居，過著幸福快樂的生活？</p>
+
+<h2 id="後話">後話</h2>
+
+<p>我覺得這部除了最後劇情莫名其妙之外，不知道是不是語言的關係，角色人名很沒有記憶點。在電影中間還搞不清楚對話中指的是誰，造成劇情理解難度，而且到最後才記住加百列的名字。不像前作的安吉拉、丁格這樣的名字，在聽到時很容易記起來。</p>
+
+<p>話雖如此這部機設還是很帥氣，也解釋了前作提到的「奈米災害」，雖然我覺得奈米機器保有意識的設定有點抽離世界觀就是。而且我覺得很可惜的是這部把樂園高層塑造成只會享樂的傢伙，反而失去至高無上的那種神秘感。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[《樂園追放 心之所向》延續了上一部的發展，也補足了一些世界觀。但劇情上沒有解決任何事情，還讓安吉拉扮黑臉，我實在是不能接受。]]></summary></entry><entry><title type="html">[電影]《樂園追放》</title><link href="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise/" rel="alternate" type="text/html" title="[電影]《樂園追放》" /><published>2026-12-04T23:00:00+08:00</published><updated>2026-12-04T23:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/expelled-from-paradise</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise/"><![CDATA[<p>在《樂園追放 心之共鳴》上映前兩週，有《樂園追放》的 4K 重映，當然趁這個機會複習這部十幾年前的作品。</p>
 
 <h2 id="樂園與地球">樂園與地球</h2>
 
@@ -808,14 +898,4 @@
 
 <h2 id="小結">小結</h2>
 
-<p>最後覺得麥叔真的很厲害，他在這部電影中完全沒有平常的嚴肅臉，而是表現出緊張、害怕、無法直視別人的樣子。除了演技之外，麥叔的肢體動作也表達出這個角色不善與人交流。在這部電影中麥叔的氣場也沒有壓過其它人，再加上所有角色都有各自特色，所以電影結束後對每個角色都還是印象深刻。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[這次 2026 年的金馬奇幻影展選擇《John 錯就錯》（The Last Viking）的原因不外乎就是麥叔了。不同於以往給人殺氣騰騰、充滿威壓的形象，在這部電影中的麥叔飾演內心封閉且不善交流的角色，但麥叔的演技仍完美讓人理解這個角色的內在情緒，真佩服他的戲路如此之廣。]]></summary></entry><entry><title type="html">[電影]《超時空輝耀姬！》</title><link href="https://lankudot.airfishlab.com/blog/2026-05-cosmic-princess-kaguya/" rel="alternate" type="text/html" title="[電影]《超時空輝耀姬！》" /><published>2026-05-10T00:00:00+08:00</published><updated>2026-05-10T00:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/cosmic-princess-kaguya</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-05-cosmic-princess-kaguya/"><![CDATA[<p>如果竹取物語發生在科技進步的世界中，那會怎麼發展？不僅角色設計豐富、作畫細緻、動作場面靈活，而且還有百合要素！如果還有經歷過 V 家繁盛時期，那一定要看看《超時空輝耀姬！》。</p>
-
-<p><img src="/assets/images/blog/2026/2026-05-10-cosmic-princess-kaguya/poster-thumb.jpg" alt="poster-thumb" /></p>
-
-<p>在不遠的未來，人們可以透過隱形眼鏡直接在虛擬空間「月讀」體驗不同的生活。對在東京獨立生活的女高中生彩葉來說，月讀是個可以抽離生活、盡情舒壓的空間，最推的 VTuber 八千代兼月讀管理員也時常在裡面舉辦活動與演唱會。某日在彩葉打工回家的路上，一道流星打下，附近的電線桿發出七彩電競光芒，冒出的竹門緩緩打開，裡面居然有一名嬰兒。萬般無奈的彩葉只好把嬰兒帶回撫養，沒想到才三四天的時間，這名嬰兒迅速長成青少女。一問之下這名少女真的是從月球來的外星人，因為月球上的生活很無聊而逃出來，彩葉覺得簡直跟竹取物語一模一樣，而把這名少女取名「輝耀姬」。</p>
-
-<p>輝耀姬透過彩葉知道月讀之後，就立刻喜歡上這個地方。恰巧八千代正舉辦大型活動，一段時間內粉絲數成長最多的直播主可以與八千代共同演出演唱會。輝耀姬慫恿彩葉，並說服她重拾作曲的能力，為她製作一首又一首的原唱曲，為自己的頻道衝刺。然而就像竹取物語一樣，當月圓的日子到來，月球就會派人把公主接回去，這次還能寫出不一樣的故事嗎?</p>
-
-<p>這部由 Netfilx 出資的動畫電影，完全可以體會到財力雄厚。不僅作畫細緻，角色表情動作靈活，連打鬥場面也不馬虎。我很喜歡角色的設計，無論是彩葉和輝耀姬的現實服裝還是在月讀中的虛擬分身造型，還是八千代的造型都相當吸引人。月讀的世界設計則是日式奇幻主題，劇情第一次進入月讀世界時，以鳥居作為登入口，進入有著宏大的建物、豐富的市集、形形色色的虛擬分身的遼闊空間，帶出這裡是一個能夠自由自在生活的另一個世界。音樂部份請來 V 家著名的作曲家，像是 ryo、HoneyWorks、40mP 等。劇中由聲優親自演唱的多首原創曲之外，也有 cover 曲，尤其是以《World Is Mine》為頭的組曲，開頭一出來就令人起雞皮疙瘩了。當中也不乏彩蛋，像是月讀主打遊戲是三對三的 LOL，還有大戰中用 Beat Saber 的方式擊敗來襲的敵人。另外我第一次聽到這麼活潑的早見沙織，最近對她的印象就是間諜家家酒的約兒，沒想到在這裡情緒非常高昂，而且歌聲很好聽。</p>
-
-<p>劇情的部份就比較四平八穩，但感人的部份還是會想流淚，尤其是輝耀姬對著彩葉說我愛妳那一幕。可惜的是結尾部份有點硬，不過跳出下一部 Netflix 影片的假結束我還滿喜歡的，當下還以為真的結束了。但重要的是有滿滿的勝者早餐！以作畫、演出、音樂的品質，自己還滿希望可以在電影院中再體驗一次。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[如果竹取物語發生在科技進步的世界中，那會怎麼發展？不僅角色設計豐富、作畫細緻、動作場面靈活，而且還有百合要素！如果還有經歷過 V 家繁盛時期，那一定要看看《超時空輝耀姬！》。]]></summary></entry></feed>
+<p>最後覺得麥叔真的很厲害，他在這部電影中完全沒有平常的嚴肅臉，而是表現出緊張、害怕、無法直視別人的樣子。除了演技之外，麥叔的肢體動作也表達出這個角色不善與人交流。在這部電影中麥叔的氣場也沒有壓過其它人，再加上所有角色都有各自特色，所以電影結束後對每個角色都還是印象深刻。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[這次 2026 年的金馬奇幻影展選擇《John 錯就錯》（The Last Viking）的原因不外乎就是麥叔了。不同於以往給人殺氣騰騰、充滿威壓的形象，在這部電影中的麥叔飾演內心封閉且不善交流的角色，但麥叔的演技仍完美讓人理解這個角色的內在情緒，真佩服他的戲路如此之廣。]]></summary></entry></feed>
