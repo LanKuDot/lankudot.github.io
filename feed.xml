@@ -1,4 +1,38 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lankudot.airfishlab.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lankudot.airfishlab.com/" rel="alternate" type="text/html" /><updated>2026-12-20T12:39:16+08:00</updated><id>https://lankudot.airfishlab.com/feed.xml</id><title type="html">烏龜漫遊 2.0</title><subtitle>記錄分享在 Unity 上製作遊戲的筆記與心得</subtitle><author><name>烏龜</name></author><entry><title type="html">[電影]《樂園追放 心之共鳴》</title><link href="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise-2/" rel="alternate" type="text/html" title="[電影]《樂園追放 心之共鳴》" /><published>2026-12-20T12:30:00+08:00</published><updated>2026-12-20T12:30:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/expelled-from-paradise-2</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise-2/"><![CDATA[<p>《樂園追放 心之所向》延續了上一部的發展，也補足了一些世界觀。但劇情上沒有解決任何事情，還讓安吉拉扮黑臉，我實在是不能接受。</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lankudot.airfishlab.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lankudot.airfishlab.com/" rel="alternate" type="text/html" /><updated>2027-01-02T21:21:38+08:00</updated><id>https://lankudot.airfishlab.com/feed.xml</id><title type="html">烏龜漫遊 2.0</title><subtitle>記錄分享在 Unity 上製作遊戲的筆記與心得</subtitle><author><name>烏龜</name></author><entry><title type="html">[電影]《外賣》</title><link href="https://lankudot.airfishlab.com/blog/2027-01-take-out/" rel="alternate" type="text/html" title="[電影]《外賣》" /><published>2027-01-02T21:20:00+08:00</published><updated>2027-01-02T21:20:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/take-out</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2027-01-take-out/"><![CDATA[<p>如果一天之內得還清 800 美金的債務，否則欠得錢得要加倍，自己又只能靠外送小費賺錢，那該怎麼辦？</p>
+
+<h2 id="困難任務">困難任務</h2>
+
+<p>主角丁明是剛偷渡到美國不久的非法移民，然而也因此欠下非法仲介一筆債務。償還日當天債主的小弟找上門，威脅如果不還錢，欠下的債務就得翻倍。但就算丁明把存下的現金全部拿出來，還是差了 800 美金，以外送小費為收入的他要在一天內賺到那麼多錢根本就是天方夜譚。</p>
+
+<p>原以為電影就要這樣讓丁明這樣陷入深淵，還好他先後向姊姊與同事ー楊借了錢，把一天內要賺得目標降到 150 美金，而且同是外送員的楊還把當天的外送單都給他跑，讓丁明能夠賺更多小費。雖然壓力減少的許多，但依然不是個簡單的任務。</p>
+
+<p><img src="/assets/images/blog/2027/2027-01-02-take-out/ming-in-trouble.webp" alt="ming-in-trouble" /></p>
+
+<h2 id="仿記錄片">仿記錄片</h2>
+
+<p>電影用記錄片的手法，塑造出這是真實事件的感覺。但是想借由長鏡頭與晃動來營造手持跟拍的作法，反而讓鏡頭過度晃動，而且只要在外送途中的畫面都在晃。到電影後半，頭都開始暈了起來，有些畫面晃到只能閉著眼睛不看，不然可能會吐出來吧。</p>
+
+<p><img src="/assets/images/blog/2027/2027-01-02-take-out/deliver-in-rain.webp" alt="deliver-in-rain" /></p>
+
+<p>不過說到真實，電影中中餐店的大姊與顧客的互動還真的是真的。導演在訪談中提到，他們在餐館營業時在一旁拍攝，以捕捉顧客最真實的反應，隨後才向顧客徵求影像使用的同意。導演也有請演員來重現以前真實發生過的事情，就連老闆娘也不知道他是演員。</p>
+
+<p>我喜歡電影不用台詞，而是透過畫面來呈現當下的社會背景。看著丁明騎著腳踏車穿梭車陣，在公寓間爬上爬下，在店內與外送地點之間忙碌地來回。形形色色的顧客中，有著不同的膚色，講著不同的語言，甚至還有人拿著非美金想付錢，而且丁明自己連英文都不會說。建構出當時的紐約曼哈頓充滿了想來美國尋求更好的機會的移民。</p>
+
+<h2 id="出外靠朋友">出外靠朋友</h2>
+
+<p>我覺得最溫馨的就是雪中送炭的同事ー楊了。丁明一開始還想靠自己解決事情，但楊看到他的樣子怪怪的，一直追問才知道丁明面臨的困境。除了借錢給他，還掩護丁明讓他可以跑所有的外送單，避免老闆娘問責。外送的空檔還開導丁明，與他談心，我覺得算是整部電影的 MVP 了。</p>
+
+<p><img src="/assets/images/blog/2027/2027-01-02-take-out/young.webp" alt="young" /></p>
+
+<p>如果有外送的顧客大方給了小費，我心裡也為丁明歡呼。雖然我一直覺得丁明在外送過程中一定會發生重大意外，電影中也遇到下雨跟單車爆胎的衰事，但小費還是一點一點的攢到目標金額。直到最後一單，不知道導演是否有意，顧客所在的社區氛圍與前面的外送地點不同之外，顧客還住在 13 樓，丁明也剛好敲了 4 下門。13 與 4，多麼不吉利的要素。果然在拿到最後一筆小費後，在電梯裡被兩個人拿槍搶劫，又剛好是打烊後的最後一單，丁明當時把所有錢都帶在身上。</p>
+
+<p>結果忙了一整天，到頭來還是一場空嗎？落魄的丁明回到打烊的店裡，留下來關店的廚師看見狀，上前關心。其實這位廚師先前也發覺丁明的行為與平常不同，還看到他身上有不尋常的傷痕。身為同事之外，也是移民的他，二話不說領了足夠的錢借給丁明，幫助他度過這個難關。人在異鄉，能有這樣朋友，真的是最溫暖的支持了。</p>
+
+<h2 id="偶然的收獲">偶然的收獲</h2>
+
+<p>老實說這部電影在我的守備範圍之外，要不是朋友揪看，不然我可能連這部電影有上映都不知道。雖然看到一半頭很暈，但是這種小人物的不日常還滿合我的胃口，而且我很喜歡用畫面來傳達背景設定的手法。</p>
+
+<p>這也是我第一次到松菸的誠品電影院，沒想到會是在美食街旁。之前有機會來到這邊時，眼中就只有食物，根本不知道電影院就在一旁。讓我的電影院地圖解鎖了一個新地方了。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[如果一天之內得還清 800 美金的債務，否則欠得錢得要加倍，自己又只能靠外送小費賺錢，那該怎麼辦？]]></summary></entry><entry><title type="html">[電影]《樂園追放 心之共鳴》</title><link href="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise-2/" rel="alternate" type="text/html" title="[電影]《樂園追放 心之共鳴》" /><published>2026-12-20T12:30:00+08:00</published><updated>2026-12-20T12:30:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/expelled-from-paradise-2</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-12-expelled-from-paradise-2/"><![CDATA[<p>《樂園追放 心之所向》延續了上一部的發展，也補足了一些世界觀。但劇情上沒有解決任何事情，還讓安吉拉扮黑臉，我實在是不能接受。</p>
 
 <h2 id="安吉拉事件之後">安吉拉事件之後</h2>
 
@@ -842,60 +876,4 @@
 
 <h2 id="小結">小結</h2>
 
-<p>跟朋友聊過發覺這部電影可能是實驗性電影，除了特別的表現手法，作畫也非常細緻。也因此優缺點很明顯，對這部電影有喜歡也有不喜歡的部份。隨著觀影體驗逐漸轉往串流的時代，在電影院的觀影體驗還是很重要。在電影院中不會被其它事物分心，再加上是買票進來看的，所以能夠專心地看完一部電影。但如果是在家裡用串流看到這部電影的話，我可能在前半就會放棄了。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[《花綠青綻放之時》也是 2026 金馬影展的開幕片，原本也想在影展觀賞這部電影，可惜播放時段都無法參加，好在這部片後來也上院線，當然就把握機會囉。]]></summary></entry><entry><title type="html">[電影]《John 錯就錯》</title><link href="https://lankudot.airfishlab.com/blog/2026-05-the-last-viking/" rel="alternate" type="text/html" title="[電影]《John 錯就錯》" /><published>2026-05-30T00:00:00+08:00</published><updated>2026-05-30T00:00:00+08:00</updated><id>https://lankudot.airfishlab.com/blog/the-last-viking</id><content type="html" xml:base="https://lankudot.airfishlab.com/blog/2026-05-the-last-viking/"><![CDATA[<p>這次 2026 年的金馬奇幻影展選擇《John 錯就錯》（The Last Viking）的原因不外乎就是麥叔了。不同於以往給人殺氣騰騰、充滿威壓的形象，在這部電影中的麥叔飾演內心封閉且不善交流的角色，但麥叔的演技仍完美讓人理解這個角色的內在情緒，真佩服他的戲路如此之廣。</p>
-
-<!-- Courtesy of embedresponsively.com -->
-
-<div class="responsive-video-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/PBBxQRUyf_Y" title="YouTube video player" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
-  </div>
-
-<p>《John 錯就錯》是一部關於解離性身分疾患（舊稱人格分裂）與照顧者面臨的困境的電影，不過導演融入幽默的元素，讓劇情不會過於嚴肅又保有深度。</p>
-
-<p class="notice--warning">本篇有劇透！</p>
-
-<h2 id="我就是約翰">我就是「約翰」</h2>
-
-<p>麥叔飾演弟弟曼弗，在電影前段就可以發現曼弗的日常反應與一般人不同，像是拼圖只收集想要的顏色、慶祝用的麵包得要疊成一座小山、覺得別人養的狗被強迫與主人生活，跟他在一起才會快樂。而當年因搶案入獄的哥哥安克，假釋出獄回到家中，發現叫弟弟「曼弗」都不理他。他們的大姊瑪格麗特告訴安克，現在曼弗是「約翰」，約翰．藍儂的那個「約翰」。</p>
-
-<p><img src="/assets/images/blog/2026/2026-05-30-the-last-viking/screenshot_01.png" alt="screenshot_01" /></p>
-
-<p>然而當下安克不把這個情況當一回事，再加上以前的同伴佛蘭明前來威脅討錢，一心只想取回當初拜託曼弗藏在舊家的贓款。每次追問弟弟埋藏位置時，反射性地直接叫他「曼弗」，但弟弟只要聽到這個名字就會起排斥反應。剛好當下旁邊都有個敞開的窗戶，無論在身在幾樓弟弟就直接往外跳。又或是在車上時，無論車速多快，也會直接開門跳車。到了醫院就醫才被診斷出患有解離性身分疾患。</p>
-
-<h2 id="治療方式就是來組樂團吧">治療方式就是來組樂團吧</h2>
-
-<p>在治療機構遇到的醫生表示，如果能讓曼弗處在他所希望的環境下，就能讓他解除心防，也就是說為了他組一個「披頭四」樂團。興致勃勃的醫生在安克還半信半疑時，就開始著手安排實驗了。然而現代不可能找到其它團員來組成樂團，所以醫生決定從其它醫院找尋同樣有解離性身分疾患的患者，而且「目前的」人格是披頭四團員之一。一場荒繆的實驗行動就這樣開始了，這時也算是中文標題「John 錯就錯」的回收了。</p>
-
-<p><img src="/assets/images/blog/2026/2026-05-30-the-last-viking/screenshot_02.png" alt="screenshot_02" /></p>
-
-<h2 id="大家都有病">大家都有病</h2>
-
-<p>安克帶著曼弗回到現在由一對夫妻經營著民宿的舊家，準備私下去找出埋藏的地方，順便住宿幾晚，也希望曼弗在這段時間能回想起來。只是沒想到這對夫妻的關係也不太好，一位是失敗的服裝設計師，正努力成為一名小說家，另一位則是只當過手部模特兒的模特兒。兩人聊著聊著就會開始酸彼此的不是，搞得安克只能尷尬陪笑。</p>
-
-<p>同時醫生也帶著一車的器材與另外兩名病患抵達這裡，準備開始練團計劃。至於為什麼只帶了兩名病患，因為其中一名擁有其中兩位披頭四團員的人格。然而曼弗沒有學過樂器，擁有歌唱與演奏能力的病患當下的人格也不是「保羅」或是「喬治」，想當然這個計劃執行的相當不順利。關係不好的民宿主人、荒腔走板的樂團、被討債的壓力，而且沒想到後來發現這名「醫生」也是病患之一。面對如此荒謬的情況，安克也瀕臨崩潰。</p>
-
-<p><img src="/assets/images/blog/2026/2026-05-30-the-last-viking/screenshot_03.png" alt="screenshot_03" /></p>
-
-<p>雖然安克只在意能不能拿回錢，但從一些動作看得出他還是關心曼弗。像是在醫生解釋病因時，安克轉身看著在治療區的弟弟，醫生的話漸漸成為背景。或是在車上為睡著的弟弟蓋上外套。這兩幕雖然沒有台詞，但可以感受到安克對曼弗的情感。</p>
-
-<h2 id="被遺忘的過去">被遺忘的過去</h2>
-
-<p>在安克回到舊家的這段時間，不斷回想起小時候在這邊發生的事。原來兩兄弟小時候經常被父親家暴。曼弗從小就有交流障礙，經常想成為一名維京人，學習他們的習俗。然而他們父親非常討厭曼弗扮成維京人，告誡安克在學校要阻止曼弗，否則會讓他被同學欺負。然而每次曼弗在學校這樣做時，安克都會護著他，想當然回家兩人都會被父親痛打一頓，並痛罵安克沒有阻止曼弗。</p>
-
-<p>在這之前安克完全沒有印象，因為小時候的他防衛性地遺忘掉這些創傷記憶了。但曼弗都還記得這些事，這段時間他告訴安克的地點，都是以前埋藏東西的地方，就是希望安克想起以前他為了保護曼弗受了多少苦。當最後挖出的是裝有父親護照與衣物的行李箱時，安克才想起他一直認為小時候就拋棄他們離開家庭的父親，其實是他在盛怒之下把父親殺死了。事件發生時曼弗也在場，鏡頭也帶到那時的電視機正播放著約翰．藍儂被瘋狂粉絲槍殺的消息，這也揭露為什麼曼弗的人格會是約翰。安克事後自己埋藏屍體並清理現場，告訴曼弗這件事要成為兩人永遠的秘密。</p>
-
-<p><img src="/assets/images/blog/2026/2026-05-30-the-last-viking/screenshot_04.png" alt="screenshot_04" /></p>
-
-<p>我覺得在幽默的劇情中，開始揭露主角擁有痛苦的過去時，所帶來的情感衝擊會更加強烈。通常電影到這邊也會進入反轉高潮的階段。在知道他們的過去後，再回頭看這一切顯得更加悲傷。安克為什麼會有易怒的性格，會去搶銀行，連假釋機會都是靠演出來的。曼弗因為長期遭受家暴，而產生防衛性人格。最可憐的是他們的大姊瑪格麗特，當時在外讀書，一直以來都被瞞在鼓裡。</p>
-
-<h2 id="這次換我保護你">這次換我保護你</h2>
-
-<p>電影最後想要討錢的佛蘭明找到他們老家來，但這次換成曼弗來保護安克了。曼弗騙佛蘭明得要開車才能到藏錢的地方，而佛蘭明為了確保曼弗不會中途逃跑，要求由曼弗開車。原本曼弗想要直踩油門讓車子爆衝，但想阻止的佛蘭明脫口而出「曼弗」這個名字，想當然曼弗反射性地開門跳車，而佛蘭明就跟著車一起撞向路樹。我很喜歡前面出現的設定在後面成為解決問題的手段，帶來「沒想到可以這樣解決」的驚喜感，又保有幽默的調性。</p>
-
-<p>意想不到的幽默，讓人心疼的過去，加上感人的反轉，最後當然少不了溫馨的收尾。我覺得導演在劇情情緒的安排上拿捏的很好。幽默感出現地恰到好處，讓嚴肅的氛圍不會延續太久。不過在揭露重要過去時，也沒有一昧地想把氣氛變輕鬆，反而是轉以感人的路線，讓情緒昇華。好在最後是溫馨結局，否則離開影廳時，心情一定很不好。而電影的幽默感還延續到結尾名單上，組團成員中有一名擁有上百個人格，在名單跑動時，會看到他釋演的角色一直在改變。</p>
-
-<p><img src="/assets/images/blog/2026/2026-05-30-the-last-viking/screenshot_05.png" alt="screenshot_05" /></p>
-
-<h2 id="小結">小結</h2>
-
-<p>最後覺得麥叔真的很厲害，他在這部電影中完全沒有平常的嚴肅臉，而是表現出緊張、害怕、無法直視別人的樣子。除了演技之外，麥叔的肢體動作也表達出這個角色不善與人交流。在這部電影中麥叔的氣場也沒有壓過其它人，再加上所有角色都有各自特色，所以電影結束後對每個角色都還是印象深刻。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[這次 2026 年的金馬奇幻影展選擇《John 錯就錯》（The Last Viking）的原因不外乎就是麥叔了。不同於以往給人殺氣騰騰、充滿威壓的形象，在這部電影中的麥叔飾演內心封閉且不善交流的角色，但麥叔的演技仍完美讓人理解這個角色的內在情緒，真佩服他的戲路如此之廣。]]></summary></entry></feed>
+<p>跟朋友聊過發覺這部電影可能是實驗性電影，除了特別的表現手法，作畫也非常細緻。也因此優缺點很明顯，對這部電影有喜歡也有不喜歡的部份。隨著觀影體驗逐漸轉往串流的時代，在電影院的觀影體驗還是很重要。在電影院中不會被其它事物分心，再加上是買票進來看的，所以能夠專心地看完一部電影。但如果是在家裡用串流看到這部電影的話，我可能在前半就會放棄了。</p>]]></content><author><name>烏龜</name></author><category term="影視閱讀" /><category term="電影" /><summary type="html"><![CDATA[《花綠青綻放之時》也是 2026 金馬影展的開幕片，原本也想在影展觀賞這部電影，可惜播放時段都無法參加，好在這部片後來也上院線，當然就把握機會囉。]]></summary></entry></feed>
